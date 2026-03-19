@@ -1,9 +1,9 @@
 {
   "id": "terminal-panel",
-  "name": "Terminal",
-  "version": "1.0.0",
+  "name": "Terminal Panel",
+  "version": "1.0.1",
   "minAppVersion": "1.0.0",
-  "description": "Open a terminal panel at the bottom of Obsidian with Ctrl+Shift+`",
+  "description": "A lightweight VS Code-style terminal panel at the bottom of your workspace.",
   "author": "joon",
   "isDesktopOnly": true
 }
