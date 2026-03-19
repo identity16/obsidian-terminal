@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-terminal",
+  "name": "Terminal",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Open a terminal panel at the bottom of Obsidian with Ctrl+Shift+`",
+  "author": "joon",
+  "isDesktopOnly": true
+}
