@@ -30,7 +30,7 @@ export class TerminalView extends ItemView {
   }
 
   private getPlugin(): any {
-    return (this.app as any).plugins.plugins["obsidian-terminal"];
+    return (this.app as any).plugins.plugins["terminal-panel"];
   }
 
   async onOpen(): Promise<void> {
@@ -64,7 +64,7 @@ export class TerminalView extends ItemView {
         (this.app.vault.adapter as any).basePath,
         ".obsidian",
         "plugins",
-        "obsidian-terminal"
+        "terminal-panel"
       );
       const vaultPath = (this.app.vault.adapter as any).basePath;
       const cols = this.terminal.cols || 80;
